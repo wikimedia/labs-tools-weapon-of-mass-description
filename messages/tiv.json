@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tarkende Terzungwe Martins"
+		]
+	},
+	"users": "Ior",
+	"settings": "Msor",
+	"login": "Nyôr",
+	"logout": "Due",
+	"source": "Itine",
+	"please-login": "Mzamber, <a href=\"login\">nyôr</a>",
+	"description": "<strong>Weapon of Mass Description</strong> ka kwagh u tomov u a ne u ian i wan ikyar man/shin ikyav sha Wikidata kpishi hen shighe môm. Nenge seer sha <a href=\"https://www.wikidata.org/wiki/Wikidata:Weapon_of_Mass_Description\">peeji u Wikidata</a> sha kwagh u tom ne.",
+	"how-many-items": "Ka akaa a me e tesen sha hiihii?",
+	"save-settings": "Yur a msor",
+	"all-users": "Hanma or u nan er tom a WMD cii",
+	"username": "Iti i or",
+	"total-edits": "Nger i kwagh sôron cii",
+	"total": "Ingegh cii"
+}
